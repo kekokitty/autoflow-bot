@@ -1,4 +1,5 @@
 # AutoFlow Bot 🤖
+[![CI/CD](https://github.com/kekokitty/autoflow-bot/actions/workflows/ci.yml/badge.svg)](https://github.com/kekokitty/autoflow-bot/actions/workflows/ci.yml)
 
 ## Multi-Platform Automation & Monitoring System
 
@@ -84,7 +85,7 @@ A production-grade Python automation bot that monitors multiple sources (website
 
 1. **Clone the repository**
 ```bash
-git clone https://github.com/yourusername/autoflow-bot.git
+git clone https://github.com/kekokitty/autoflow-bot.git
 cd autoflow-bot
 ```
 
